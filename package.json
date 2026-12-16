@@ -55,7 +55,7 @@
     "bluebird": "^3.7.2",
     "knex": "^0.95.6",
     "lodash": "^4.17.15",
-    "snowflake-sdk": "1.6.3"
+    "snowflake-sdk": "1.15.0"
   },
   "devDependencies": {
     "@types/bluebird": "3.5.29",
@@ -64,7 +64,7 @@
     "@types/lodash": "4.14.149",
     "@types/node": "13.7.0",
     "chai": "4.2.0",
-    "jest": "25.1.0",
+    "jest": "30.5.2",
     "mocha": "7.1.1",
     "mysql": "2.18.1",
     "sinon": "9.0.1",
